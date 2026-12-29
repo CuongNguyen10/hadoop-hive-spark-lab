@@ -1,0 +1,3 @@
+mode,model,train_rows,test_rows,accuracy,weighted_f1,fit_run1_sec,fit_run2_sec,fit_run3_sec,fit_avg_sec
+cluster,LogisticRegression,792879,197442,0.2511927553408089,0.20520074898818438,11.156,3.434,3.105,5.898
+cluster,DecisionTree,792879,197442,0.2488578924443634,0.23188654991029334,5.62,,,5.62

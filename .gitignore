@@ -1,0 +1,4 @@
+*.log
+__pycache__/
+work/*.docx
+work/shop_transactions.csv
